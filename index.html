@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layr｜為你而生的貼文排版</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#top" aria-label="實習導航首頁"><span>in</span>實習導航</a>
+    <nav>
+      <a href="#jobs">探索職缺</a>
+      <a href="#how">如何開始</a>
+      <a href="#stories">實習故事</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button" id="loginButton">登入</button>
+      <button class="small-button" id="joinButton">免費註冊</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>專為大學生打造的實習平台</p>
+        <h1>把好奇心，<br><em>變成你的第一份經驗。</em></h1>
+        <p class="hero-text">從新創到知名企業，探索適合你的實習機會。<br>不只找一份工作，更找到未來的方向。</p>
+        <form class="search-box" id="searchForm">
+          <label class="search-field">
+            <span class="icon">⌕</span>
+            <input id="searchInput" type="search" placeholder="想探索什麼領域？例如：行銷、設計、工程">
+          </label>
+          <button type="submit">開始探索 <span>→</span></button>
+        </form>
+        <div class="popular"><strong>熱門搜尋</strong><button data-term="行銷">行銷</button><button data-term="軟體工程">軟體工程</button><button data-term="設計">設計</button><button data-term="商業分析">商業分析</button></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="yellow-disc"></div>
+        <div class="doodle sparkle one">✦</div><div class="doodle sparkle two">✦</div>
+        <div class="doodle squiggle">〰</div>
+        <div class="photo-card main-photo"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="學生討論專案"></div>
+        <div class="floating-card badge-card"><div class="mini-icon purple">↗</div><div><small>本週新增</small><b>128 個職缺</b></div></div>
+        <div class="floating-card profile-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80" alt=""><div><b>找到適合的舞台</b><small>從你的興趣出發</small></div><span>♡</span></div>
+      </div>
+    </section>
+
+    <section class="numbers">
+      <div><strong>2,500<span>+</span></strong><p>精選實習職缺</p></div>
+      <div><strong>680<span>+</span></strong><p>合作企業夥伴</p></div>
+      <div><strong>12,000<span>+</span></strong><p>學生正在探索</p></div>
+      <div><strong>4.9<span>/5</span></strong><p>學生推薦評分</p></div>
+    </section>
+
+    <section class="jobs-section" id="jobs">
+      <div class="section-heading"><div><p class="eyebrow"><span></span>探索機會</p><h2>現在，從這裡開始。</h2></div><a href="#jobs" id="showAll">查看所有職缺 <span>→</span></a></div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="全部">全部職缺</button><button class="filter" data-filter="科技">科技</button><button class="filter" data-filter="行銷">行銷</button><button class="filter" data-filter="設計">設計</button><button class="filter" data-filter="商業">商業／管理</button><button class="filter" data-filter="社會">社會影響</button>
+      </div>
+      <div class="job-grid" id="jobGrid">
+        <article class="job-card" data-category="科技" data-search="軟體工程 前端 科技">
+          <div class="job-top"><div class="company-logo round purple-logo">M</div><button class="heart" aria-label="收藏職缺">♡</button></div>
+          <div class="job-title"><p>MEET</p><h3>前端工程實習生</h3><span>科技 · 台北市</span></div><div class="tags"><span>混合辦公</span><span>每週 3 天</span></div><footer><span>2 天前發布</span><button class="apply">查看職缺 <b>→</b></button></footer>
+        </article>
+        <article class="job-card" data-category="行銷" data-search="品牌 行銷 社群 電商">
+          <div class="job-top"><div class="company-logo square orange-logo">ㄑ</div><button class="heart" aria-label="收藏職缺">♡</button></div>
+          <div class="job-title"><p>可不可熟成紅茶</p><h3>品牌行銷實習生</h3><span>餐飲 · 台中市</span></div><div class="tags"><span>現場工作</span><span>每週 2–3 天</span></div><footer><span>3 天前發布</span><button class="apply">查看職缺 <b>→</b></button></footer>
+        </article>
+        <article class="job-card" data-category="設計" data-search="產品設計 UI UX 設計 科技">
+          <div class="job-top"><div class="company-logo round green-logo">L</div><button class="heart" aria-label="收藏職缺">♡</button></div>
+          <div class="job-title"><p>LINE Taiwan</p><h3>產品設計實習生</h3><span>科技 · 台北市</span></div><div class="tags"><span>混合辦公</span><span>每週 3 天</span></div><footer><span>5 天前發布</span><button class="apply">查看職缺 <b>→</b></button></footer>
+        </article>
+        <article class="job-card" data-category="商業" data-search="商業分析 數據 策略 管理 顧問">
+          <div class="job-top"><div class="company-logo square blue-logo">D</div><button class="heart" aria-label="收藏職缺">♡</button></div><div class="job-title"><p>DataMinds</p><h3>商業分析實習生</h3><span>顧問 · 台北市</span></div><div class="tags"><span>遠端優先</span><span>每週 3 天</span></div><footer><span>6 天前發布</span><button class="apply">查看職缺 <b>→</b></button></footer>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState">找不到符合的職缺，試試其他關鍵字。</p>
+    </section>
+
+    <section class="how-section" id="how"><div class="how-copy"><p class="eyebrow"><span></span>簡單三步驟</p><h2>你的實習旅程，<br>可以很有方向。</h2><p>我們幫你減少摸索的時間，讓每一次投遞，都更接近想去的地方。</p><a href="#jobs">馬上找職缺 <span>→</span></a></div><div class="steps"><div><i>01</i><h3>認識自己</h3><p>探索興趣與技能，找到適合你的職涯可能。</p></div><div><i>02</i><h3>探索職缺</h3><p>用領域、地點與工作型態，精準找到機會。</p></div><div><i>03</i><h3>勇敢投遞</h3><p>完成個人檔案，向理想團隊踏出第一步。</p></div></div></section>
+    <section class="quote" id="stories"><p>「實習導航讓我第一次覺得，<br>找實習可以是一件很期待的事。」</p><div><span class="avatar">林</span><b>林予晴</b><small>政大廣告系 · 品牌行銷實習生</small></div></section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true"><div class="modal-content"><button class="close-modal" aria-label="關閉">×</button><div class="modal-icon">✦</div><h2 id="modalTitle">歡迎加入實習導航</h2><p id="modalText">建立帳號後，就能收藏職缺與追蹤申請進度。</p><button class="modal-button" id="modalConfirm">開始建立我的檔案</button></div></div>
+  <footer class="site-footer"><a class="logo" href="#top"><span>in</span>實習導航</a><p>給每一個正在探索未來的你。</p><small>© 2024 Internav. All rights reserved.</small></footer>
+  <div id="igApp"><aside class="ig側欄"><a class="ig品牌" href="#ig首頁"><span>拾</span><b>拾光<br>排版</b></a><nav><a class="ig目前" href="#ig首頁">⌑ <b>我的工作台</b></a><a href="#ig靈感">✦ <b>靈感牆</b></a><a href="#ig靈感">♡ <b>我的收藏</b></a></nav><div class="ig帳號"><span>林</span><b>林小晴</b><i>⌄</i></div></aside><main id="ig首頁"><header class="ig頂列"><div><p>星期六，八月 30 日</p><h1>嗨，小晴！今天想說些什麼？</h1></div><button id="新建按鈕">＋ 建立新貼文</button></header><section class="ig工作區"><div class="ig區標"><div><p>創作工作台</p><h2>把你的想法，變成一張好看的貼文。</h2></div><button id="草稿按鈕">⌑ 儲存草稿</button></div><div class="ig編輯器"><section class="ig設定"><div class="ig分頁"><button class="ig分頁目前" data-ig-tab="內容">內容</button><button data-ig-tab="風格">風格</button><button data-ig-tab="版型">版型</button></div><div class="ig面板" data-ig-panel="內容"><label>這篇貼文想說什麼？</label><textarea id="貼文文字" maxlength="70">慢一點也沒關係，
+生活正在好好發生。</textarea><small class="ig字數"><span id="字數">0</span> / 70</small><label class="ig加距">加一張照片 <small>（選填）</small></label><label class="ig上傳" for="照片上傳"><input id="照片上傳" type="file" accept="image/*"><span>↥</span><b>上傳你的照片</b><small>支援 JPG、PNG，建議使用直式照片</small></label></div><div class="ig面板 ig隱藏" data-ig-panel="風格"><label>選擇你的色彩心情</label><div class="ig色彩"><button class="ig色彩項 ig已選" data-ig-theme="奶油" style="--a:#f6e8ce;--b:#e9b77e"><i></i>溫柔奶油</button><button class="ig色彩項" data-ig-theme="海洋" style="--a:#c5e6e9;--b:#6ea6b2"><i></i>清晨海洋</button><button class="ig色彩項" data-ig-theme="暮紫" style="--a:#e4d6ee;--b:#9577ae"><i></i>微醺暮紫</button><button class="ig色彩項" data-ig-theme="森林" style="--a:#d7e1cc;--b:#72917a"><i></i>靜謐森林</button></div><label class="ig加距">文字個性</label><div class="ig字體"><button class="ig字體項 ig已選" data-ig-font="圓潤">圓潤溫柔</button><button class="ig字體項" data-ig-font="明體">文藝感性</button><button class="ig字體項" data-ig-font="粗體">俐落有力</button></div></div><div class="ig面板 ig隱藏" data-ig-panel="版型"><label>選一個最像你的版型</label><div class="ig版型"><button class="ig版型項 ig已選" data-ig-layout="日記"><i class="ig縮圖 ig日記"></i>日記留白</button><button class="ig版型項" data-ig-layout="大字"><i class="ig縮圖 ig大字"></i>大字宣言</button><button class="ig版型項" data-ig-layout="相片"><i class="ig縮圖 ig相片"></i>照片故事</button></div></div><div class="ig提示卡"><span>✦</span><p><b>風格小提醒</b>每一次創作都會更認識自己，慢慢找到最舒服的表達方式。</p></div></section><section class="ig預覽區"><div class="ig預覽頂">即時預覽 <div><button id="縮小">−</button><b id="比例">100%</b><button id="放大">＋</button></div></div><div class="ig畫布"><div class="ig貼文 ig主題-奶油 ig字體-圓潤 ig版型-日記" id="貼文預覽"><div class="ig貼頂"><span>⌁</span><span>l i n . s h i n e</span><span>♡</span></div><div class="ig照片" id="預覽照片"><span>✦</span></div><p id="預覽文字"></p><div class="ig貼底"><span>2026.08.30</span><span>慢慢生活 · 012</span></div></div></div><div class="ig預覽底"><span>● 已自動儲存</span><button id="下載按鈕">↓ 下載貼文</button></div></section></div></section><section class="ig靈感" id="ig靈感"><div class="ig區標"><div><p>今日靈感</p><h2>為你挑選的風格方向</h2></div><button>探索更多 →</button></div><div class="ig卡組"><article><span>溫暖日常</span><p>把平凡的日子，<br>寫成溫柔的詩。</p><i>☼</i></article><article><span>自我對話</span><p>留一點空白，<br>給正在成長的自己。</p><i>⌁</i></article><article><span>週末片刻</span><p>在喜歡的事情裡，<br>慢慢發光。</p><i>✿</i></article></div></section></main><div class="ig浮訊" id="提示">已儲存到你的草稿</div></div>
+  <script src="script.js"></script>
+</body>
+</html>
